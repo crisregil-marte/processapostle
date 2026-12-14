@@ -398,18 +398,12 @@ async function loadVideos() {
       const description = document.createElement("p");
       description.textContent = video.description || "";
 
-      const watchLink = document.createElement("a");
-      watchLink.className = "button";
-      watchLink.href =
-        "https://www.youtube.com/watch?v=" + encodeURIComponent(videoId);
-      watchLink.target = "_blank";
-      watchLink.rel = "noopener noreferrer";
-      watchLink.textContent = "Watch on YouTube";
+      
 
       content.appendChild(title);
       content.appendChild(category);
       content.appendChild(description);
-      content.appendChild(watchLink);
+     
 
       card.appendChild(frame);
       card.appendChild(content);
