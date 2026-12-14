@@ -8,7 +8,7 @@
       "description": "Consulting Map"
     },
     {
-      "published": false,
+      "published": true,
       "title": "Bitcoin",
       "category": "General",
       "description": "Preview",
