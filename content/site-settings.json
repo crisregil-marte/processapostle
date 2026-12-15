@@ -1,11 +1,27 @@
 {
   "browser_title": "Process Apostle",
-  "video_section": {
-    "heading": "ProcessApostle Video Collection",
-    "description": "A growing collection of educational videos designed to make Philippine land processes easier to understand."
-  },
   "meta_description": "Process Apostle is an educational advocacy helping Philippine citizens understand land transactions, compliance, agrarian reform and land disputes.",
   "brand_name": "PROCESS APOSTLE",
+  "navigation": {
+    "about": "About",
+    "topics": "Topics",
+    "videos": "Videos",
+    "consultancy": "Consultancy"
+  },
+  "hero": {
+    "eyebrow": "EDUCATION • ADVOCACY • PUBLIC SERVICE",
+    "heading": "Understanding Processes, One Step at a Time.",
+    "description": "An educational advocacy dedicated to helping Philippine citizens understand the processes involving land transactions, compliance requirements, agrarian reform and land disputes.",
+    "primary_button": "Explore Videos",
+    "secondary_button": "Consultancy Services",
+    "background_image": "",
+    "background_position": "center"
+  },
+  "about": {
+    "heading": "What is ProcessApostle?",
+    "paragraph": "Government processes can sometimes be difficult to understand. ProcessApostle seeks to make these processes more accessible through educational videos, practical explanations and citizen-friendly information. Our purpose is to help people become better informed about their rights, responsibilities and available remedies.",
+    "image": "https://tackleworld.com.au/cdn/shop/articles/beach-fishing_6f4f618b-bf8c-4c77-9ea9-a2dea10e743e.png?v=1790314117&width=700"
+  },
   "topics": {
     "land_transactions_title": "Land Transactions",
     "heading": "Explore Our Topics",
@@ -19,16 +35,20 @@
     "agrarian_description": "Understanding land coverage, distribution, CLOAs, agricultural tenancy and related concerns.",
     "compliance_description": "A practical look at documentary requirements, government offices and regulatory procedures."
   },
-  "about": {
-    "heading": "What is ProcessApostle?",
-    "paragraph": "Government processes can sometimes be difficult to understand. ProcessApostle seeks to make these processes more accessible through educational videos, practical explanations and citizen-friendly information. Our purpose is to help people become better informed about their rights, responsibilities and available remedies.",
-    "image": "https://tackleworld.com.au/cdn/shop/articles/beach-fishing_6f4f618b-bf8c-4c77-9ea9-a2dea10e743e.png?v=1790314117&width=700"
+  "video_section": {
+    "heading": "ProcessApostle Video Collection",
+    "description": "A growing collection of educational videos designed to make Philippine land processes easier to understand."
   },
   "consultancy": {
     "heading": "Need Assistance?",
     "description": "For individuals who need assistance with land-related concerns, consultancy services are available through separate consultation arrangements.",
     "button": "Consultation Inquiries",
-    "note": "Booking and contact details will be provided here."
+    "note": "Contact Information: processapostle.proton.me"
+  },
+  "footer": {
+    "brand": "PROCESS APOSTLE",
+    "tagline": "Making Philippine Land Processes More Understandable.",
+    "note": "Educational Advocacy | Philippines"
   },
   "colors": {
     "header_background": "#3e4845",
@@ -51,25 +71,5 @@
     "page_background": "#c9c9b2",
     "video_placeholder_background": "#3e4845",
     "header_text": "#ffffff"
-  },
-  "navigation": {
-    "about": "About",
-    "topics": "Topics",
-    "videos": "Videos",
-    "consultancy": "Consultancy"
-  },
-  "hero": {
-    "eyebrow": "EDUCATION • ADVOCACY • PUBLIC SERVICE",
-    "heading": "Understanding Processes, One Step at a Time.",
-    "description": "An educational advocacy dedicated to helping Philippine citizens understand the processes involving land transactions, compliance requirements, agrarian reform and land disputes.",
-    "primary_button": "Explore Videos",
-    "secondary_button": "Consultancy Services",
-    "background_image": "",
-    "background_position": "center"
-  },
-  "footer": {
-    "brand": "PROCESS APOSTLE",
-    "tagline": "Making Philippine Land Processes More Understandable.",
-    "note": "Educational Advocacy | Philippines"
   }
 }
