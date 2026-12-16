@@ -42,13 +42,14 @@
   "consultancy": {
     "heading": "Need Assistance?",
     "description": "For individuals who need assistance with land-related concerns, consultancy services are available through separate consultation arrangements.",
-    "button": "processapostle@proton.me",
-    "note": "https://crisregil-marte.github.io/process-hub/#"
+    "button": "Visit our Virtual Office",
+    "button_url": "https://crisregil-marte.github.io/process-hub/#",
+    "note": "Booking and contact details will be provided here."
   },
   "footer": {
     "brand": "PROCESS APOSTLE",
     "tagline": "Making Philippine Land Processes More Understandable.",
-    "note": "Educational Advocacy | Philippines"
+    "note": "Educational Advocacy | Philippines" 
   },
   "colors": {
     "header_background": "#3e4845",

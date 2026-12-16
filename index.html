@@ -510,6 +510,10 @@ async function loadSiteSettings() {
     setText("#consultancy .section-title", s.consultancy?.heading);
     setText("#consultancy .intro > p", s.consultancy?.description);
     setText("#consultancy .button", s.consultancy?.button);
+    const officeButton = document.querySelector("#consultancy .button");
+    if (officeButton && s.consultancy?.button_url) {
+    officeButton.href = s.consultancy.button_url;
+      }
     setText("#consultancy .intro > p:last-of-type", s.consultancy?.note);
 
     // 8. Footer

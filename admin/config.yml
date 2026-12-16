@@ -145,6 +145,7 @@ collections:
               - { label: Heading, name: heading, widget: string }
               - { label: Description, name: description, widget: text }
               - { label: Button Label, name: button, widget: string }
+              - { label: Button URL, name: button_url, widget: string }
               - { label: Additional Note, name: note, widget: text }
 
           - label: Footer
