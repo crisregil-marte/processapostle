@@ -330,6 +330,7 @@ async function loadVideos() {
 
     videos.forEach(video => {
       let embedUrl = "";
+      let isDirectVideo = false;
 
       try {
         const url = new URL(video.youtube_url);
@@ -355,8 +356,19 @@ async function loadVideos() {
           if (/^[a-zA-Z0-9_-]+$/.test(id)) {
             embedUrl = "https://drive.google.com/file/d/" + encodeURIComponent(id) + "/preview";
           }
+        } else if (url.pathname.toLowerCase().endsWith(".mp4")) {
+          embedUrl = url.href;
+          isDirectVideo = true;
         }
       } catch (error) {
+        console.warn("Invalid video address:", video.youtube_url);
+      }
+
+      if (!embedUrl) {
+        console.warn("Unsupported video address:", video.youtube_url);
+        return;
+      }
+	(error) {
         console.warn("Invalid video address:", video.youtube_url);
       }
 
@@ -368,19 +380,29 @@ async function loadVideos() {
       const card = document.createElement("div");
       card.className = "video-card";
 
-      const frame = document.createElement("div");
-      frame.style.cssText = "position:relative;width:100%;aspect-ratio:16/9;";
+           const frame = document.createElement("div");
+      frame.style.cssText = "position:relative;width:100%;aspect-ratio:16/9;background:#000;";
 
-      const iframe = document.createElement("iframe");
-      iframe.src = embedUrl;
-      iframe.title = video.title || "ProcessApostle video";
-      iframe.loading = "lazy";
-      iframe.allowFullscreen = true;
-      iframe.referrerPolicy = "strict-origin-when-cross-origin";
-      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-      iframe.style.cssText = "position:absolute;top:0;left:0;width:100%;height:100%;border:0;";
+      if (isDirectVideo) {
+        const videoEl = document.createElement("video");
+        videoEl.src = embedUrl;
+        videoEl.controls = true;
+        videoEl.playsInline = true;
+        videoEl.preload = "metadata";
+        videoEl.style.cssText = "position:absolute;top:0;left:0;width:100%;height:100%;background:#000;";
+        frame.appendChild(videoEl);
+      } else {
+        const iframe = document.createElement("iframe");
+        iframe.src = embedUrl;
+        iframe.title = video.title || "ProcessApostle video";
+        iframe.loading = "lazy";
+        iframe.allowFullscreen = true;
+        iframe.referrerPolicy = "strict-origin-when-cross-origin";
+        iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+        iframe.style.cssText = "position:absolute;top:0;left:0;width:100%;height:100%;border:0;";
 
-      frame.appendChild(iframe);
+        frame.appendChild(iframe);
+      }
 
       const content = document.createElement("div");
       content.className = "video-content";
@@ -609,9 +631,5 @@ async function loadSiteSettings() {
 loadSiteSettings();
 </script>
 
-</body>
-</html>
-
-  
 </body>
 </html>
